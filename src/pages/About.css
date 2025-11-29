@@ -453,6 +453,55 @@
 }
 
 @media (max-width: 768px) {
+
+    .section-story,
+    .section-values,
+    .section-flavor-lab,
+    .section-sourcing,
+    .section-timeline,
+    .section-artisans {
+        padding: 4rem 0;
+    }
+
+    .about-hero {
+        height: 50vh;
+    }
+
+    .about-hero h1 {
+        font-size: 3rem;
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .story-content {
+        order: 2;
+        /* Image first on mobile usually looks better, or keep text first. Let's keep text first for story flow. */
+    }
+
+    .story-image {
+        height: 300px;
+        /* Limit image height */
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+        /* Stack values */
+        gap: 2rem;
+    }
+
+    .lab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .artisans-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        /* Allow smaller cards */
+    }
+
+    /* Timeline Mobile */
     .timeline-line {
         left: 20px;
     }
@@ -461,10 +510,12 @@
         padding-right: 0;
         padding-left: 50px;
         justify-content: flex-start;
+        margin-bottom: 3rem;
     }
 
     .timeline-item.right {
         padding-left: 50px;
+        justify-content: flex-start;
     }
 
     .timeline-item.left .timeline-content,
@@ -482,7 +533,29 @@
         left: 8px;
     }
 
+    .timeline-date {
+        font-size: 2rem;
+        top: 0.5rem;
+        right: 1rem;
+    }
+
+    /* Map Mobile */
     .map-container {
         height: 300px;
+        background-size: cover;
+        /* Ensure map covers area */
+    }
+
+    .point-label {
+        display: none;
+        /* Hide labels by default on mobile to avoid clutter */
+    }
+
+    .map-point:active .point-label {
+        display: block;
+        /* Show on tap */
+        position: relative;
+        top: -40px;
+        z-index: 10;
     }
 }

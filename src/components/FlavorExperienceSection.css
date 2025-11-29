@@ -148,31 +148,83 @@
 }
 
 @media (max-width: 768px) {
+    .flavor-experience-section {
+        height: 300vh;
+        /* Reduced scroll height for mobile */
+    }
+
     .circle-container {
         left: 50%;
-        top: 30%;
+        top: 35%;
+        /* Move up slightly */
+        transform: translate(-50%, -50%);
     }
 
     .product-visual {
-        width: 30vh;
-        height: 30vh;
+        width: 35vh;
+        /* Slightly larger on mobile relative to viewport */
+        height: 35vh;
     }
 
+    /* Adjust rotation for mobile to be more vertical-friendly if needed, 
+       but keeping the circle logic is fine if centered. 
+       We need to ensure the item is upright. */
     .plate-item {
-        transform: rotate(var(--angle)) translateY(30vh) rotate(calc(var(--angle) * -1)) !important;
+        /* On mobile, we might want to reduce the radius of the circle (translateX) */
+        transform: rotate(var(--angle)) translateY(25vh) rotate(calc(var(--angle) * -1)) !important;
     }
 
     .product-details-overlay {
         right: 0;
         width: 100%;
-        top: 50%;
-        height: 50%;
-        padding: 2rem;
+        top: auto;
+        bottom: 0;
+        height: 45%;
+        /* Bottom half of screen */
+        padding: 1.5rem;
         align-items: flex-start;
+        background: linear-gradient(to top, rgba(253, 251, 247, 0.95) 80%, transparent);
+        /* Add background to ensure text readability over images/bg */
+    }
+
+    .details-card {
+        width: 100%;
+        text-align: center;
+        max-width: none;
     }
 
     .flavor-title {
-        font-size: 3rem;
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .flavor-desc {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        /* Limit lines on small screens */
+        line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .flavor-price {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .btn-flavor-add {
+        margin: 0 auto;
+        /* Center button */
+        padding: 0.8rem 1.5rem;
+        font-size: 1rem;
+    }
+
+    .scroll-indicator {
+        bottom: 1rem;
+        opacity: 0.5;
+        transform: translateX(-50%) scale(0.8);
     }
 }
 
