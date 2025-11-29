@@ -1,0 +1,106 @@
+:root {
+  --color-primary: #021f3f;
+  /* Deep Navy */
+  --color-secondary: #c5a059;
+  /* Gold/Bronze */
+  --color-accent: #e0c3fc;
+  /* Soft Lavender/Pink for subtle highlights */
+  --color-cream: #fdfbf7;
+  /* Off-white/Cream */
+  --color-text: #021f3f;
+  /* Dark Navy */
+  --color-text-light: #5a6b7c;
+  /* Muted Blue-Grey */
+  --color-white: #ffffff;
+
+  --font-main: 'Outfit', 'Inter', system-ui, sans-serif;
+  --font-display: 'Playfair Display', serif;
+  /* For headings */
+
+  --shadow-sm: 0 4px 6px rgba(2, 31, 63, 0.05);
+  --shadow-md: 0 10px 15px rgba(2, 31, 63, 0.1);
+  --shadow-lg: 0 20px 25px rgba(2, 31, 63, 0.15);
+  --shadow-xl: 0 25px 50px rgba(2, 31, 63, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-cream);
+  color: var(--color-text);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.1;
+  font-weight: 700;
+  font-family: var(--font-display, var(--font-main));
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 4.5rem;
+}
+
+h2 {
+  font-size: 3.5rem;
+}
+
+h3 {
+  font-size: 2.5rem;
+}
+
+/* Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-text);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
