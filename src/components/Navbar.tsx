@@ -36,8 +36,8 @@ const Navbar: React.FC = () => {
                 </Link>
                 <div className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
                     <NavLink to="/" className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'} onClick={() => setIsMenuOpen(false)}>Home</NavLink>
+                    <NavLink to="/about" className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'} onClick={() => setIsMenuOpen(false)}>About</NavLink>
                     <NavLink to="/shop" className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'} onClick={() => setIsMenuOpen(false)}>Shop</NavLink>
-                    <a href="#" className="nav-link">Our Story</a>
                 </div>
                 <button className="mobile-menu-btn" onClick={() => setIsMenuOpen(!isMenuOpen)}>
                     {isMenuOpen ? <X size={24} /> : <Menu size={24} />}

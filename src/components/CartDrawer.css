@@ -63,6 +63,10 @@
     margin-bottom: 1rem;
 }
 
+.empty-cart .btn {
+    color: var(--color-secondary);
+}
+
 .cart-item {
     display: flex;
     gap: 1rem;
@@ -166,4 +170,5 @@
 .btn-checkout {
     width: 100%;
     text-align: center;
+    color: var(--color-secondary);
 }

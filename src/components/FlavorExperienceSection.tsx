@@ -116,7 +116,7 @@ const FlavorExperienceSection: React.FC = () => {
                             >
                                 <h1 className="flavor-title">{product.name}</h1>
                                 <p className="flavor-desc">{product.description}</p>
-                                <div className="flavor-price">${product.price.toFixed(2)}</div>
+                                <div className="flavor-price">₹{product.price.toFixed(2)}</div>
                                 <button className="btn-flavor-add" onClick={() => addToCart(product)}>
                                     <ShoppingBag size={20} /> Add to Cart
                                 </button>

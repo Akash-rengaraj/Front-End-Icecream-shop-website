@@ -39,7 +39,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ id, name, description, price,
                 <h3 className="product-title">{name}</h3>
                 <p className="product-desc">{description}</p>
                 <div className="product-footer">
-                    <span className="product-price">${price.toFixed(2)}</span>
+                    <span className="card-price">₹{price.toFixed(2)}</span>
                     <button className="btn-add" onClick={handleAddToCart}>Add to Cart</button>
                 </div>
             </div>

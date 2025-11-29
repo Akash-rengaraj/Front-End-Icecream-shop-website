@@ -44,7 +44,7 @@ const CartDrawer: React.FC = () => {
                                         <img src={item.image} alt={item.name} className="cart-item-image" />
                                         <div className="cart-item-details">
                                             <h3>{item.name}</h3>
-                                            <p className="cart-item-price">${item.price.toFixed(2)}</p>
+                                            <p className="cart-item-price">₹{item.price.toFixed(2)}</p>
                                             <div className="cart-item-controls">
                                                 <div className="quantity-controls">
                                                     <button onClick={() => updateQuantity(item.id, item.quantity - 1)}>
@@ -69,7 +69,7 @@ const CartDrawer: React.FC = () => {
                             <div className="cart-footer">
                                 <div className="cart-total">
                                     <span>Total:</span>
-                                    <span>${cartTotal.toFixed(2)}</span>
+                                    <span>₹{cartTotal.toFixed(2)}</span>
                                 </div>
                                 <button className="btn btn-primary btn-checkout">Checkout</button>
                             </div>
