@@ -1,73 +1,69 @@
-# React + TypeScript + Vite
+# 🍦 Millora - Artisanal Ice Cream Experience
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Live Preview](https://img.shields.io/badge/Live%20Preview-Visit%20Site-blue?style=for-the-badge&logo=render)](https://millora-sample.onrender.com/)
 
-Currently, two official plugins are available:
+![Project Preview](/preview.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+> **A premium, artisanal ice cream brand website built with React 19, TypeScript, and Vite.**
+>
+> Features buttery smooth scrolling with Lenis, immersive animations via Framer Motion, and a dynamic shopping experience. Designed with a modern, responsive aesthetic to showcase handcrafted flavors and the brand's story in a visually stunning interface.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **🎨 Modern Aesthetic**: Visually stunning design with glassmorphism, vibrant colors, and premium typography.
+- **🌊 Smooth Experience**: Integrated `lenis` for buttery smooth scrolling interactions.
+- **🎬 Immersive Animations**: Powered by `framer-motion` for engaging entry and hover effects.
+- **🛍️ Dynamic Cart**: Fully functional shopping cart context with persistent state.
+- **📱 Fully Responsive**: Optimized for all devices from mobile phones to large desktop screens.
+- **⚡ Blazing Fast**: Built on Vite for instant server start and optimized production builds.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Framework**: [React 19](https://react.dev/)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: CSS Modules / Vanilla CSS
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Routing**: [React Router DOM](https://reactrouter.com/)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🚀 Getting Started
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Follow these steps to set up the project locally.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/yourusername/icecream-website-sample.git
+    ```
+
+2.  **Install dependencies**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server**
+    ```bash
+    npm run dev
+    ```
+
+## 📦 Deployment
+
+This project is fully configured for deployment on static hosting platforms like **Netlify**, **Vercel**, or **GitHub Pages**.
+
+### Build for Production
+
+To create an optimized production build:
+
+```bash
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The build artifacts will be generated in the `dist/` directory.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Netlify Configuration
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+A `_redirects` file is automatically included in the `public` folder to ensure client-side routing works correctly on Netlify (handling 404s by redirecting to index.html).
+
+---
+
+Made with 🍦 by [Your Name]
